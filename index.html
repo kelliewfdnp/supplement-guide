@@ -11,7 +11,7 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,"Songti SC","Noto Serif SC",seri
 h1{font-size:19px;letter-spacing:.04em;text-transform:uppercase;line-height:1.25}h2{font-size:19px;margin-bottom:8px}h3{font-size:15px}
 header{position:sticky;top:0;z-index:5;background:var(--hd);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 14px 0}
 .top{display:flex;align-items:center;gap:10px}.tt{flex:1;min-width:0}
-.logo{flex:none;width:46px;height:46px;border-radius:50%;background:var(--wine);border:1px solid var(--wine);display:flex;align-items:center;justify-content:center;color:#fff}
+.logo{flex:none;width:38px;height:38px;border-radius:50%;background:var(--wine);border:1px solid var(--wine);display:flex;align-items:center;justify-content:center;color:#fff}
 :root[data-theme=dark] .logo{background:#292524;border-color:var(--gold);color:var(--gold)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo{background:#292524;border-color:var(--gold);color:var(--gold)}}
 .eb{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);line-height:1.5}
@@ -86,7 +86,8 @@ table,.box,.card{max-width:100%}
 .rw-cred{font-size:12.5px;font-weight:600;letter-spacing:.3px;color:var(--rw-gold);margin-bottom:12px}
 .rw-bio{font-size:13.5px;line-height:1.7;margin:0 0 18px;color:var(--rw-fg)}
 .rw-cta{border:1px solid #B08B48;background:#B08B48;color:#fff;border-radius:10px;padding:11px 18px;font:600 11px Inter,"PingFang SC",sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
-@media(max-width:480px){.ch .chip{font-size:12px;padding:6px 10px}.ph .chip{font-size:11.5px;padding:4px 9px}}
+@media(max-width:480px){.ch .chip{font-size:12px;padding:6px 10px}.ph .chip{font-size:12px;padding:5px 10px}.logo{width:40px;height:40px}.logo svg{width:19px;height:19px}}
+.logo svg{width:18px;height:18px}
 @media print{
 :root,:root[data-theme=dark]{--bg:#fff!important;--fg:#000!important;--mut:#444!important;--card:#fff!important;--line:#999!important;--soft:#eee!important;--gold:#7a5a1e!important;--wine:#7A1C2E!important}
 header,.noprint,.rw-about{display:none!important}.tab{display:none!important}#t4{display:block!important}body{background:#fff}.box{border-color:#000}.card{border-radius:8px}}
