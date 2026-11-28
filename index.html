@@ -59,8 +59,9 @@ select,input[type=text],input[type=date]{height:42px}
 .ph{align-items:stretch}
 select,input[type=date]{-webkit-appearance:none;appearance:none;min-width:0}
 select{padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23a8a29e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
-input[type=date]{display:block;text-align:left;line-height:1.2}
-input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.2em}
+input[type=date]{display:block;text-align:left;line-height:40px}
+.fld input[type=date]{padding:0 12px}
+input[type=date]::-webkit-date-and-time-value{text-align:left;line-height:40px;min-height:40px;margin:0}
 .fld select,.fld input{width:100%;height:42px}
 table,.box,.card{max-width:100%}
 @media(max-width:560px){.fg{grid-template-columns:1fr 1fr}.fg .fld:last-child:nth-child(odd){grid-column:1/-1}}
@@ -140,9 +141,8 @@ r2:["Binders: bedtime window, 2 h before and after all supplements and medicatio
 r3:["Probiotic and antimicrobial: at least 2–3 h apart.","益生菌和抗菌类之间至少隔 2–3 小时。"],
 r4:["Medications: 2 h before/after unless your practitioner says otherwise.","药物：前后隔 2 小时，除非医师另有说明。"],
 bf:["Do not take binder if no bowel movement today; contact clinic if constipation persists.","今天没有排便就不要服用吸附剂；如果持续便秘，请联系诊所。"],
-pt:["Introduce one product at a time. Once your practitioner's target is reached and tolerated, mark it Target dose reached and move to the next. Do not start the next product during a negative reaction.","一次只加一个产品。达到医师的目标用量并耐受后，标记为“已达目标用量”，再开始下一个。出现不适反应时，先不要开始下一个产品。"],
+pt:["Introduce one product at a time. Once your practitioner's target is reached and tolerated, set it to Target dose reached in the Checklist and move to the next. Do not start the next product during a negative reaction.","一次只加一个产品。达到医师的目标用量并耐受后，在清单里把它设为“已达目标用量”，再开始下一个。出现不适反应时，先不要开始下一个产品。"],
 now:["Now","当前"],nx:["Next up: ","下一个："],
-mk:["Mark target dose reached","标记已达目标用量"],bk:["Back to On-hand","改回“有”"],
 rx:["Reaction","反应"],dt:["Date","日期"],
 x0:["Not set","未选择"],x1:["Helps","有帮助"],x2:["No reaction","没有反应"],x3:["Negative","不适"],
 a1:["Target symptom improves → keep going toward your practitioner's target.","目标症状有改善 → 继续向医师的目标用量增加。"],
@@ -156,7 +156,7 @@ e2:["Severe: stop and contact the clinic.","比较严重：请停用并联系诊
 e3:["Do not increase the binder at the same time as Biocidin.","不要在加 Biocidin 的同时增加吸附剂。"],
 pl:["Pulse mode (maintenance nutrients only)","脉冲模式（仅限维持类营养素）"],
 pe:["My practitioner has enabled Pulse mode","医师已允许使用脉冲模式"],
-pn:["Pulse is not available for antimicrobials or binders; they follow a fixed course under practitioner monitoring.","抗菌类和吸附剂不能用脉冲模式，需按医师监测下的固定疗程进行。"],
+pn:["Pulse mode is not available for antimicrobials or binders; they follow a fixed course under practitioner monitoring.","抗菌类和吸附剂不能用脉冲模式，需按医师监测下的固定疗程进行。"],
 pp:["Pulse on","脉冲开"],
 pr:["Print / Save as PDF","打印 / 存为 PDF"],
 tb:["Titration summary","加量汇总"],
