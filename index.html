@@ -32,7 +32,7 @@ main{max-width:760px;margin:0 auto;padding:14px}
 :root[data-theme=dark] .btn.wine{color:#1C1917}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.wine{color:#1C1917}}
 .chip{font:inherit;font-size:14px;background:var(--soft);color:var(--fg);border:1px solid var(--line);border-radius:14px;padding:8px 14px;cursor:pointer}
 .chip.on{background:var(--on);color:var(--onfg);border-color:var(--gold)}
-.ph,.ch{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.ph .chip{font-size:12px;padding:5px 10px}
+.ph,.ch{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.ph .chip{font-size:12px;padding:4px 10px;border-radius:12px}
 .p{border-top:1px solid var(--line);padding:12px 0}
 .tag{font-size:11px;border:1px solid var(--line);border-radius:99px;padding:1px 9px;color:var(--mut);margin-left:6px}
 .tag.g{color:var(--grn);border-color:var(--grn)}.tag.n{color:var(--sg);border-color:var(--sg)}
@@ -54,7 +54,7 @@ input[type=checkbox]{accent-color:var(--gold)}
 .lb2{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
 select,input[type=text],input[type=date]{height:42px}
 .chk{display:flex;align-items:center;gap:8px}
-.ch{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.ch .chip{font-size:13px;padding:8px 12px;white-space:nowrap}
+.ch{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.ch .chip{font-size:12.5px;padding:6px 12px;border-radius:12px;white-space:nowrap}
 .ph{align-items:stretch}
 select,input[type=date]{-webkit-appearance:none;appearance:none;min-width:0}
 select{padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23a8a29e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
@@ -86,6 +86,7 @@ table,.box,.card{max-width:100%}
 .rw-cred{font-size:12.5px;font-weight:600;letter-spacing:.3px;color:var(--rw-gold);margin-bottom:12px}
 .rw-bio{font-size:13.5px;line-height:1.7;margin:0 0 18px;color:var(--rw-fg)}
 .rw-cta{border:1px solid #B08B48;background:#B08B48;color:#fff;border-radius:10px;padding:11px 18px;font:600 11px Inter,"PingFang SC",sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
+@media(max-width:480px){.ch .chip{font-size:12px;padding:6px 10px}.ph .chip{font-size:11.5px;padding:4px 9px}}
 @media print{
 :root,:root[data-theme=dark]{--bg:#fff!important;--fg:#000!important;--mut:#444!important;--card:#fff!important;--line:#999!important;--soft:#eee!important;--gold:#7a5a1e!important;--wine:#7A1C2E!important}
 header,.noprint,.rw-about{display:none!important}.tab{display:none!important}#t4{display:block!important}body{background:#fff}.box{border-color:#000}.card{border-radius:8px}}
