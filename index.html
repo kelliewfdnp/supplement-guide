@@ -90,6 +90,11 @@ table,.box,.card{max-width:100%}
 .rw-cta{border:1px solid #B08B48;background:#B08B48;color:#fff;border-radius:10px;padding:11px 18px;font:600 11px Inter,"PingFang SC",sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
 @media(max-width:480px){.ch .chip{font-size:12px;padding:6px 10px}.ph .chip{font-size:12px;padding:5px 10px}.logo{width:40px;height:40px}.logo svg{width:19px;height:19px}}
 .logo svg{width:18px;height:18px}
+.h2r{display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:nowrap;min-height:36px;margin-bottom:8px}.h2r h2{margin:0;line-height:1.3;min-width:0}
+.lnk{font:inherit;font-size:12.5px;background:none;border:0;color:var(--gold);text-decoration:underline;cursor:pointer;padding:0;line-height:1.3;flex:none;white-space:nowrap}
+.dn{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;margin:6px 0}.dn b{flex:1;text-align:center;line-height:1.3}
+.dn .chip{flex:none;width:42px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;font-size:16px;line-height:1}
+.tag.n{white-space:nowrap}
 @media print{
 :root,:root[data-theme=dark]{--bg:#fff!important;--fg:#000!important;--mut:#444!important;--card:#fff!important;--line:#999!important;--soft:#eee!important;--gold:#7a5a1e!important;--wine:#7A1C2E!important}
 header,.noprint,.rw-about{display:none!important}.tab{display:none!important}#t4{display:block!important}body{background:#fff}.box{border-color:#000}.card{border-radius:8px}}
@@ -114,7 +119,7 @@ n1:["Checklist","清单"],n2:["Order & Timing","顺序与时间"],n3:["Titration
 nm:["Client name","姓名"],sd:["Start date","开始日期"],
 p1A:["1A Remove reactive food","1A 暂时避开容易引起反应的食物"],p1B:["1B Digestive enzyme support","1B 消化酶支持"],p2:["2 Repair gut lining","2 修复肠道黏膜"],p3:["3 Rebalance gut microbiome","3 调整肠道菌群平衡"],p4:["4 Reinoculate good bugs","4 补充有益菌"],p5:["5 Retest (optional)","5 复查（可选）"],
 rat:["Support the gut first, then evict; reinoculate after rebalancing; retest when indicated.","先养护肠道，再清除；调整平衡后补充有益菌；需要时复查。"],
-dose:["Dose","用量"],sec:["Secondary","次要"],tpr:["Product","产品"],tst:["Status","状态"],tdo:["Dose","用量"],
+dose:["Daily target","每日目标用量"],sec:["Secondary","次要"],tpr:["Product","产品"],tst:["Status","状态"],tpl:["Titration plan","加量计划"],ps:["Day 1 starts","第 1 天开始于"],pt0:["today, until you set a start date","今天；设定开始日期前暂以今天为准"],sk:["Set a daily target to include:","请先设定每日目标用量，才会排入："],tsd:["Starts","开始日期"],tgd:["At target","达标日期"],bs:["Your titration starts on","你的加量将从以下日期开始："],tdy:["Return to today's schedule","回到今天的时间表"],oth:["Other number…","其他数量…"],cnum:["Enter number","输入数量"],dq2:["Schedule","时间表"],
 l1:["Support the gut and body first, before any eviction.","先养护肠道和身体，再进行清除。"],
 l2:["Eviction of bugs & restoring gut flora (mostly Biocidin Botanicals USA).","清除有害菌并重建肠道菌群（主要来自 Biocidin Botanicals USA）。"],
 d1A:["Take out foods your body reacts to, so the gut can settle.","暂时避开身体有反应的食物，让肠道安静下来。"],
@@ -132,7 +137,7 @@ onh:["on hand or at target","已备齐或已达标"],
 g_v:["Vitamins","维生素"],g_e:["Enzymes (before meals)","消化酶（餐前）"],g_s:["Support","营养支持"],g_a:["Antimicrobial","抗菌类"],g_p:["Probiotic","益生菌"],g_b:["Binder","吸附剂"],
 c_wk:["On waking","起床后"],c_bm:["Before meals","餐前"],c_am:["Morning","早"],c_pm:["Afternoon","午后"],c_ev:["Evening","晚"],c_bd:["Bedtime","睡前"],
 dq:["Today's schedule","今天的时间表"],
-db:["Only what is listed here. Dosage comes from your protocol sheet.","只吃这里列出的，用量按你的方案单。"],
+db:["Add 1 per day until your practitioner's daily target, then the next product starts. Only what is listed here.","每天加 1 个单位，加到医师设定的每日目标用量后，再开始下一个产品。只吃这里列出的。"],
 tn:["Default times are a starting point. Your practitioner may change them. High-capsule products (e.g. multivitamin 8 caps/day) are split across meals; never take the full dose at once.","默认时间只是起点，医师可能会调整。粒数多的产品（如综合维生素每天 8 粒）要分到几餐吃，不要一次吃完。"],
 nh:["No products marked On-hand or Target dose reached yet. Set them in Checklist.","还没有标记为“有”或“已达目标用量”的产品，请先在清单里设置。"],
 rl:["Timing rules","时间规则"],
@@ -143,7 +148,7 @@ r4:["Medications: 2 h before/after unless your practitioner says otherwise.","�
 bf:["Do not take binder if no bowel movement today; contact clinic if constipation persists.","今天没有排便就不要服用吸附剂；如果持续便秘，请联系诊所。"],
 pt:["Introduce one product at a time. Once your practitioner's target is reached and tolerated, set it to Target dose reached in the Checklist and move to the next. Do not start the next product during a negative reaction.","一次只加一个产品。达到医师的目标用量并耐受后，在清单里把它设为“已达目标用量”，再开始下一个。出现不适反应时，先不要开始下一个产品。"],
 now:["Now","当前"],nx:["Next up: ","下一个："],
-rx:["Reaction","反应"],dt:["Date","日期"],
+rx:["Reaction","反应"],dt:["Reaction date","反应日期"],
 x0:["Not set","未选择"],x1:["Helps","有帮助"],x2:["No reaction","没有反应"],x3:["Negative","不适"],
 a1:["Target symptom improves → keep going toward your practitioner's target.","目标症状有改善 → 继续向医师的目标用量增加。"],
 a2:["Reactions can take a while to show. Keep going toward your target. If you're at target with no response, flag for practitioner review.","反应可能需要一段时间才会出现。继续向目标用量增加；如果已到目标仍没有反应，请标记给医师复核。"],
@@ -176,10 +181,12 @@ const P=[
 {id:"bq",n:"Biocidin Liquid",g:"a",ph:2,sl:["am","pm"],d:["drop",1,5]},
 {id:"pf",n:"Proflora 4R",g:"p",ph:2,sl:["ev"],d:["capsule",1,1]},
 {id:"gi",n:"G.I. Detox",g:"b",ph:2,sl:["bd"],d:["capsule",1,1]},
-{id:"bn",n:"Other binders (charcoal, chlorella, fulvic/humic, apple pectin, bentonite clay)",z:"其他吸附剂（活性炭、小球藻、富里酸/腐植酸、苹果果胶、膨润土）",g:"b",ph:2,sl:["bd"]}];
+{id:"oe",n:"Other digestive enzyme",z:"其他消化酶",g:"e",ph:2,sl:["bm"],d:["unit",1,10,1]},
+{id:"bn",n:"Other binders (charcoal, chlorella, fulvic/humic, apple pectin, bentonite clay)",z:"其他吸附剂（活性炭、小球藻、富里酸/腐植酸、苹果果胶、膨润土）",g:"b",ph:2,sl:["bd"],d:["serving",1,1]}];
 const MAINT=["mv","d3","mg","pc","ac"],SL=["wk","bm","am","pm","ev","bd"],PH=["1A","1B","2","3","4","5"];
-let S={lang:"en",theme:"",tab:1,name:"",phase:"1A",start:"",st:{},ds:{},rx:{},dt:{},nt:{},fl:{},po:0,pp:{},rt:0};
+let S={lang:"en",theme:"",tab:1,name:"",phase:"1A",start:"",st:{},ds:{},cx:{},vo:0,rx:{},dt:{},nt:{},fl:{},po:0,pp:{},rt:0};
 try{Object.assign(S,JSON.parse(localStorage.getItem("dress3")||"{}"))}catch(e){}
+S.vo=0;
 const sum=()=>[S.name&&"<b>"+esc(S.name)+"</b>",new Date().toISOString().slice(0,10),t("p"+S.phase),S.start].filter(Boolean).join(" · ");
 const t=k=>D[k][S.lang=="zh"?1:0],$=i=>document.getElementById(i);
 const save=()=>{try{localStorage.setItem("dress3",JSON.stringify(S))}catch(e){}};
@@ -188,12 +195,31 @@ const nm=p=>S.lang=="zh"&&p.z?p.z:p.n;
 const has=p=>S.st[p.id]=="h"||S.st[p.id]=="t";
 const hv=()=>P.filter(has),focus=()=>P.find(p=>S.st[p.id]=="h");
 const hasBinder=()=>hv().some(p=>p.g=="b");
-function sched(){const h=hv();if(!h.length)return`<p class="mut">${t("nh")}</p>`;
-return`<table class="sched">${SL.map(k=>{const it=h.filter(p=>p.sl.includes(k));if(!it.length)return"";
-return`<tr class="${k=="bd"?"bd":""}"><td>${t("c_"+k)}</td><td>${it.map(p=>esc(nm(p))).join("<br>")}${k=="bd"?`<div class="fine" style="font-weight:400">${t("bf")}</div>`:""}</td></tr>`}).join("")}</table>`}
+const DAY=864e5,tdy=()=>{const d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())},pdt=x=>{const[y,m,d]=x.split("-").map(Number);return Date.UTC(y,m-1,d)};
+const fmt=ms=>new Date(ms).toLocaleDateString(S.lang=="zh"?"zh-CN":"en-GB",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"});
+const uni=(p,n)=>n+" "+p.d[0]+(n>1?"s":""),dayTxt=n=>S.lang=="zh"?"第 "+n+" 天":"Day "+n,rampTxt=(k,c)=>S.lang=="zh"?"第 "+k+"/"+c+" 天":"Day "+k+"/"+c;
+const vdate=()=>tdy()+(S.vo||0)*DAY;
+function plan(){let off=0;const out=[],skip=[],t0=S.start?pdt(S.start):tdy();
+hv().forEach(p=>{const c=+S.ds[p.id]||0;if(!c){skip.push(p);return}
+if(S.st[p.id]=="t"){out.push({p,c,s:-1e9,full:1});return}
+if(p.g=="e"){out.push({p,c,s:0});return}
+out.push({p,c,s:off});off+=c});return{out,skip,t0}}
+const didx=()=>Math.round((vdate()-plan().t0)/DAY);
+function dist(step,p,c){const n=p.sl.length,b=Math.floor(c/n),r=c%n;let left=step;const o={};p.sl.forEach((k,i)=>{const x=Math.min(left,b+(i<r?1:0));if(x>0)o[k]=x;left-=x});return o}
+function sched(i){const rows={};plan().out.forEach(e=>{const step=e.full?e.c:(i<e.s?0:Math.min(i-e.s+1,e.c));if(!step)return;const d=dist(step,e.p,e.c);let first=1;for(const k in d){(rows[k]=rows[k]||[]).push({p:e.p,n:d[k],step,c:e.c,ramp:first&&!e.full&&i-e.s<e.c});first=0}});
+if(!Object.keys(rows).length)return`<p class="mut">${t("nh")}</p>`;
+return`<table class="sched">${SL.map(k=>!rows[k]?"":`<tr class="${k=="bd"?"bd":""}"><td>${t("c_"+k)}</td><td>${rows[k].map(x=>`<div>${esc(nm(x.p))} — ${uni(x.p,x.n)}${x.ramp?`<span class="tag n">${rampTxt(x.step,x.c)}</span>`:""}</div>`).join("")}${k=="bd"?`<div class="fine" style="font-weight:400">${t("bf")}</div>`:""}</td></tr>`).join("")}</table>`}
+function planHtml(){const{out,skip,t0}=plan();
+let h=`<p class="mut">${t("ps")}: <b>${fmt(t0)}</b>${S.start?"":" ("+t("pt0")+")"}</p>`;
+if(out.length)h+=`<div class="ov"><table class="t"><tr><th>${t("tpr")}</th><th>${t("dose")}</th><th>${t("tsd")}</th><th>${t("tgd")}</th></tr>${out.map(e=>`<tr><td>${esc(nm(e.p))}</td><td>${uni(e.p,e.c)}</td><td>${e.full?"—":fmt(t0+e.s*DAY)}</td><td>${e.full?t("st"):fmt(t0+(e.s+e.c-1)*DAY)}</td></tr>`).join("")}</table></div>`;
+if(skip.length)h+=`<p class="fine am">${t("sk")} ${skip.map(nm).join(", ")}</p>`;
+return h}
+const pr=()=>{const q=$("plan");if(q)q.innerHTML=planHtml()};
 function act(id){const r=S.rx[id];return r=="x1"?t("a1"):r=="x2"?t("a2"):r=="x3"?t("a3"):""}
 function tcard(p){const id=p.id,f=focus(),n=P.filter(q=>S.st[q.id]=="h"),nx=f&&n[1];
-const dose=p.d?`<label class="fld"><span class="lb2">${t("dose")}</span><select data-a="ds" data-i="${id}"><option value="">${t("x0")}</option>${Array.from({length:p.d[2]-p.d[1]+1},(_,k)=>p.d[1]+k).map(v=>`<option value="${v}" ${S.ds[id]==v?"selected":""}>${v} ${p.d[0]}${v>1?"s":""}</option>`).join("")}</select></label>`:"";
+const dose=p.d?(()=>{const mx=p.d[2],fr=p.d[3],cv=+S.ds[id]||0,cu=fr&&(S.cx[id]||cv>mx);
+const op=Array.from({length:mx-p.d[1]+1},(_,k)=>p.d[1]+k).map(v=>`<option value="${v}" ${!cu&&cv==v?"selected":""}>${v} ${p.d[0]}${v>1?"s":""}</option>`).join("");
+return`<label class="fld"><span class="lb2">${t("dose")}</span><select data-a="ds" data-i="${id}"><option value="">${t("x0")}</option>${op}${fr?`<option value="x" ${cu?"selected":""}>${t("oth")}</option>`:""}</select></label>${cu?`<label class="fld"><span class="lb2">${t("cnum")}</span><input type="number" min="1" max="99" inputmode="numeric" data-a="dsn" data-i="${id}" value="${cv>mx?cv:""}"></label>`:""}`})():"";
 return`<div class="p"><div class="nr"><b>${esc(nm(p))}</b>${S.st[id]=="t"?`<span class="tag g">${t("st")}</span>`:""}${f&&f.id==id?`<span class="tag n">${t("now")}</span>`:""}</div>
 ${f&&f.id==id&&nx?`<div class="fine">${t("nx")}${esc(nm(nx))}</div>`:""}
 <div class="fg">${dose}<label class="fld"><span class="lb2">${t("rx")}</span><select data-a="rx" data-i="${id}">${["","x1","x2","x3"].map(x=>`<option value="${x}" ${(S.rx[id]||"")==x?"selected":""}>${x?t(x):t("x0")}</option>`).join("")}</select></label><label class="fld"><span class="lb2">${t("dt")}</span><input type="date" data-a="dt" data-i="${id}" value="${S.dt[id]||""}"></label></div>
@@ -208,17 +234,22 @@ const view={
 return`<div class="card"><h2>${t("ck")}</h2><p class="mut">${t("ckh")}</p><p class="mut">${n} / 8 Phase 1 · ${t("onh")}</p>
 <div class="lb">${t("h1")}</div><p class="mut" style="margin:0 0 4px">${t("l1")}</p>${P.filter(p=>p.ph==1).map(crow).join("")}
 <div class="lb">${t("h2")}</div><p class="mut" style="margin:0 0 4px">${t("l2")}</p>${P.filter(p=>p.ph==2).map(crow).join("")}<p class="fine">${t("ask")}</p></div>`},
-2(){return`<div class="card"><h2>${t("dq")}</h2><p class="fine">${t("db")}</p>${sched()}<p class="fine">${t("tn")}</p>${hasBinder()?`<div class="box r">${t("bf")}</div>`:""}</div>
+2(){const t0=plan().t0,i=didx();
+return`<div class="card"><div class="h2r"><h2>${t(S.vo?"dq2":"dq")}</h2>${S.vo?`<button class="lnk" data-a="vt">${t("tdy")}</button>`:""}</div>
+<div class="dn"><button class="chip" data-a="vp" aria-label="Previous day">‹</button><b>${fmt(vdate())}${i>=0?" · "+dayTxt(i+1):""}</b><button class="chip" data-a="vn" aria-label="Next day">›</button></div>
+<p class="fine">${t("db")}</p>${i>=0?sched(i):`<p class="mut">${t("bs")} ${fmt(t0)}.</p>`}<p class="fine">${t("tn")}</p>${hasBinder()?`<div class="box r">${t("bf")}</div>`:""}</div>
 <div class="card"><h2>${t("rl")}</h2><ul><li>${t("r1")}</li><li>${t("r2")}</li><li>${t("r3")}</li><li>${t("r4")}</li></ul><div class="box r">${t("bf")}</div></div>`},
 3(){const h=hv(),neg=h.some(p=>S.rx[p.id]=="x3");
-return`<div class="card"><h2>${t("n3")}</h2><p class="mut">${t("pt")}</p>${neg?`<div class="box">${t("hold")}</div>`:""}${h.length?h.map(tcard).join(""):`<p class="mut">${t("nh")}</p>`}</div>
+return`<div class="card"><h2>${t("tpl")}</h2><div class="fg" style="margin:6px 0"><label class="fld"><span class="lb2">${t("sd")}</span><input type="date" data-a="start" value="${S.start}"></label></div><div id="plan">${planHtml()}</div></div>
+<div class="card"><h2>${t("n3")}</h2><p class="mut">${t("pt")}</p>${neg?`<div class="box">${t("hold")}</div>`:""}${h.length?h.map(tcard).join(""):`<p class="mut">${t("nh")}</p>`}</div>
 <div class="card"><h2>${t("hx")}</h2><div class="box r"><ul><li>${t("e1")}</li><li>${t("e2")}</li><li>${t("e3")}</li></ul></div></div>
 <div class="card"><h2>${t("pl")}</h2><label class="chk"><input type="checkbox" data-a="po" ${S.po?"checked":""}> ${t("pe")}</label><p class="fine">${t("pn")}</p></div>`},
 4(){const h=hv();return`<div class="card"><h2>${t("ti")}</h2><div class="noprint row"><button class="btn wine" data-a="print">${t("pr")}</button></div>
 <div class="fg noprint" style="margin:10px 0"><label class="fld"><span class="lb2">${t("nm")}</span><input type="text" data-a="name" value="${esc(S.name)}"></label><label class="fld"><span class="lb2">${t("sd")}</span><input type="date" data-a="start" value="${S.start}"></label></div>
 <p id="sm">${sum()}</p>
-<h2>${t("dq")}</h2>${sched()}
-<h2 style="margin-top:12px">${t("tb")}</h2>${h.length?`<div class="ov"><table class="t"><tr><th>${t("tpr")}</th><th>${t("tst")}</th><th>${t("tdo")}</th><th>${t("rx")}</th><th>${t("dt")}</th></tr>${h.map(p=>`<tr><td>${esc(nm(p))}</td><td>${S.st[p.id]=="t"?t("st"):t("sh")}</td><td>${S.ds[p.id]?S.ds[p.id]+" "+p.d[0]+(S.ds[p.id]>1?"s":""):"—"}</td><td>${S.rx[p.id]?t(S.rx[p.id]):"—"}</td><td>${S.dt[p.id]||""}</td></tr>`).join("")}</table></div>`:`<p class="mut">${t("nh")}</p>`}
+<h2>${t("tpl")}</h2>${planHtml()}
+<h2 style="margin-top:12px">${t(S.vo?"dq2":"dq")} · ${fmt(vdate())}</h2>${didx()>=0?sched(didx()):`<p class="mut">${t("bs")} ${fmt(plan().t0)}.</p>`}
+<h2 style="margin-top:12px">${t("tb")}</h2>${h.length?`<div class="ov"><table class="t"><tr><th>${t("tpr")}</th><th>${t("tst")}</th><th>${t("rx")}</th><th>${t("dt")}</th></tr>${h.map(p=>`<tr><td>${esc(nm(p))}</td><td>${S.st[p.id]=="t"?t("st"):t("sh")}</td><td>${S.rx[p.id]?t(S.rx[p.id]):"—"}</td><td>${S.dt[p.id]||""}</td></tr>`).join("")}</table></div>`:`<p class="mut">${t("nh")}</p>`}
 <div class="box r"><h3>${t("hx")}</h3><ul><li>${t("e1")}</li><li>${t("e2")}</li><li>${t("a3")}</li></ul></div>
 ${hasBinder()?`<div class="box r">${t("bf")}</div>`:""}<div class="box">${t("r2")}<br>${t("r4")}</div><div class="box">${t("ct")}</div>
 <label class="chk noprint"><input type="checkbox" data-a="rt" ${S.rt?"checked":""}> ${t("rt")}</label>${S.rt?`<div class="box g">${t("rm")}</div>`:""}</div>`}};
@@ -231,10 +262,12 @@ $("nv").innerHTML=[1,3,2,4].map(i=>`<button class="tb ${S.tab==i?"on":""}" data-
 $("m").innerHTML=`<div class="ph noprint">${PH.map(x=>`<button class="chip ${S.phase==x?"on":""}" data-a="phs" data-v="${x}">${t("p"+x)}</button>`).join("")}</div><p class="mut noprint" style="margin:4px 0"><b>${t("p"+S.phase)}</b> — ${t("d"+S.phase)}</p><p class="mut noprint">${t("sb")} ${t("rat")}</p><div class="tab" id="t${S.tab}" style="display:block">${view[S.tab]()}</div>`}
 $("lg").onclick=e=>{const l=e.target.dataset.l;if(l){S.lang=l;save();R()}};
 document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b||/INPUT|SELECT/.test(b.tagName))return;const a=b.dataset.a,i=b.dataset.i;
-if(a=="tab")S.tab=+b.dataset.v;else if(a=="phs")S.phase=b.dataset.v;else if(a=="st")S.st[i]=b.dataset.v;else if(a=="mk")S.st[i]="t";else if(a=="bk")S.st[i]="h";else if(a=="print"){window.print();return}else return;save();R()});
+if(a=="tab")S.tab=+b.dataset.v;else if(a=="phs")S.phase=b.dataset.v;else if(a=="st")S.st[i]=b.dataset.v;else if(a=="vp")S.vo--;else if(a=="vn")S.vo++;else if(a=="vt")S.vo=0;else if(a=="print"){window.print();return}else return;save();R()});
 document.addEventListener("change",e=>{const x=e.target,a=x.dataset.a;if(!a)return;const i=x.dataset.i,v=x.type=="checkbox"?(x.checked?1:0):x.value;
-if(["dt","nt","ds"].includes(a)){S[a][i]=v;save();return}
-if(a=="name"||a=="start"){S[a]=v;save();const m=$("sm");if(m)m.innerHTML=sum();return}
+if(a=="ds"){const was=S.cx[i];if(v=="x"){S.cx[i]=1;S.ds[i]="";save();R();return}S.cx[i]=0;S.ds[i]=v;save();pr();if(was)R();return}
+if(a=="dsn"){S.ds[i]=Math.max(1,Math.min(99,Math.round(+v)||0))||"";save();pr();return}
+if(["dt","nt"].includes(a)){S[a][i]=v;save();return}
+if(a=="name"||a=="start"){S[a]=v;save();const m=$("sm");if(m)m.innerHTML=sum();if(a=="start")pr();return}
 if(["rx","fl","pp"].includes(a))S[a][i]=v;else if(["po","rt"].includes(a))S[a]=v;else return;save();R()});
 R();
 </script><script>
