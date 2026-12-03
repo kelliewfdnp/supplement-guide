@@ -261,7 +261,7 @@ $("nv").innerHTML=[1,3,2,4].map(i=>`<button class="tb ${S.tab==i?"on":""}" data-
 $("m").innerHTML=`<div class="ph noprint">${PH.map(x=>`<button class="chip ${S.phase==x?"on":""}" data-a="phs" data-v="${x}">${t("p"+x)}</button>`).join("")}</div><p class="mut noprint" style="margin:4px 0"><b>${t("p"+S.phase)}</b> — ${t("d"+S.phase)}</p><p class="mut noprint">${t("sb")} ${t("rat")}</p><div class="tab" id="t${S.tab}" style="display:block">${view[S.tab]()}</div>`}
 $("lg").onclick=e=>{const l=e.target.dataset.l;if(l){S.lang=l;save();R()}};
 document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b||/INPUT|SELECT/.test(b.tagName))return;const a=b.dataset.a,i=b.dataset.i;
-if(a=="tab")S.tab=+b.dataset.v;else if(a=="phs")S.phase=b.dataset.v;else if(a=="st")S.st[i]=b.dataset.v;else if(a=="vp")S.vo--;else if(a=="vn")S.vo++;else if(a=="vt")S.vo=0;else if(a=="print"){window.print();return}else return;save();R()});
+if(a=="tab"){const nt=+b.dataset.v;if(nt==S.tab){window.scrollTo({top:0,behavior:"smooth"});return}S.tab=nt}else if(a=="phs")S.phase=b.dataset.v;else if(a=="st")S.st[i]=b.dataset.v;else if(a=="vp")S.vo--;else if(a=="vn")S.vo++;else if(a=="vt")S.vo=0;else if(a=="print"){window.print();return}else return;save();R();if(a=="tab")window.scrollTo(0,0)});
 document.addEventListener("change",e=>{const x=e.target,a=x.dataset.a;if(!a)return;const i=x.dataset.i,v=x.type=="checkbox"?(x.checked?1:0):x.value;
 if(a=="ds"){const was=S.cx[i];if(v=="x"){S.cx[i]=1;S.ds[i]="";save();R();return}S.cx[i]=0;S.ds[i]=v;save();pr();if(was)R();return}
 if(a=="dsn"){S.ds[i]=Math.max(1,Math.min(99,Math.round(+v)||0))||"";save();pr();return}
